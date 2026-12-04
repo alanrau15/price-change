@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex, nofollow">
+    <title>Portfolio Tracker</title>
+    <link rel="stylesheet" href="styles.css?v=20261204-enc">
+  </head>
+  <body>
+    <main id="lockScreen" class="lock-screen">
+      <form id="passwordForm" class="lock-card">
+        <h1>投資總表</h1>
+        <p class="hint">資料已加密，請輸入手機密碼（8 碼）。</p>
+        <label>
+          密碼（8 碼）
+          <input id="passwordInput" type="password" autocomplete="current-password" placeholder="請輸入 8 碼密碼" required>
+        </label>
+        <label class="remember">
+          <input id="rememberInput" type="checkbox" checked>
+          記住這台裝置
+        </label>
+        <button id="unlockBtn" class="primary-button" type="submit">解鎖</button>
+        <div id="passwordMessage" class="lock-message" role="alert"></div>
+      </form>
+    </main>
+
+    <div id="appShell" class="app-shell" hidden>
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">唯讀 · 加密同步</p>
+          <h1>投資總表</h1>
+          <p id="savedAtHint" class="lan-hint">-</p>
+        </div>
+        <div class="actions">
+          <span id="updatedAt" class="status-pill">讀取中</span>
+          <button id="refreshBtn" class="primary-button" type="button">重新整理</button>
+          <button id="logoutBtn" class="secondary-button" type="button">鎖定</button>
+        </div>
+      </header>
+
+      <section class="summary-grid" aria-label="資產摘要">
+        <div class="metric-card"><span>總資產 USD</span><strong id="totalUsd">-</strong></div>
+        <div class="metric-card"><span>約當台幣</span><strong id="totalTwd">-</strong><small id="fxRate">匯率尚未更新</small></div>
+        <div class="metric-card"><span>股票與 ETF</span><strong id="securitiesValue">-</strong></div>
+        <div class="metric-card"><span>現金</span><strong id="cashValue">-</strong></div>
+        <div class="metric-card"><span>今日市值變化</span><strong id="dayChangeValue">-</strong></div>
+        <div class="metric-card"><span>最大持股</span><strong id="largestHolding">-</strong></div>
+      </section>
+
+      <section class="panel">
+        <div class="panel-heading row-heading">
+          <h2>持股明細</h2>
+          <button id="copyBtn" class="secondary-button" type="button">複製持股</button>
+        </div>
+        <div class="table-wrap">
+          <table class="holdings-table">
+            <thead>
+              <tr><th>代號</th><th>股數</th><th>最新價格</th><th>日變動</th><th>市值變化</th><th>市值</th><th>佔比</th></tr>
+            </thead>
+            <tbody id="holdingsBody"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="panel">
+        <div class="panel-heading"><h2>收盤後總資產追蹤</h2></div>
+        <div class="history-stats">
+          <div><span>目前紀錄</span><strong id="historyCount">0 筆</strong></div>
+          <div><span>最新總資產</span><strong id="latestHistoryTotal">-</strong></div>
+          <div><span>累計變化</span><strong id="historyChange">-</strong></div>
+          <div><span>最高點回落</span><strong id="historyDrawdown">-</strong></div>
+          <div><span>近 7 日</span><strong id="historyChange7d">-</strong></div>
+          <div><span>近 30 日</span><strong id="historyChange30d">-</strong></div>
+          <div><span>近 90 日</span><strong id="historyChange90d">-</strong></div>
+        </div>
+        <div id="historyChart" class="chart-box"></div>
+        <div class="table-wrap compact">
+          <table>
+            <thead>
+              <tr><th>日期</th><th>總資產</th><th>較前筆</th><th>股票與 ETF</th><th>現金</th><th>記錄時間</th></tr>
+            </thead>
+            <tbody id="historyBody"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="panel">
+        <div class="panel-heading"><h2>最近變動</h2></div>
+        <div id="changeLog" class="change-log"></div>
+      </section>
+    </div>
+
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    <script src="app.js?v=20261205-live" type="module"></script>
+  </body>
+</html>
