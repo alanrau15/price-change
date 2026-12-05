@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T09:15:43.930Z",
+  "updatedAt": "2026-12-05T18:12:35.727Z",
   "source": "Yahoo via GitHub Actions",
   "symbols": [
     "NVDA",
@@ -53,7 +53,7 @@
       "changePercent": -2.6407402999285887,
       "currency": "USD",
       "exchange": "NGM",
-      "marketTime": "2026-12-04T21:00:00.000Z",
+      "marketTime": "2026-12-04T21:00:01.000Z",
       "source": "Yahoo"
     },
     "GLW": {
@@ -105,7 +105,7 @@
     "rate": 33.039,
     "source": "Yahoo",
     "symbol": "TWD=X",
-    "updatedAt": "2026-12-05T09:15:43.971Z"
+    "updatedAt": "2026-12-05T18:12:35.788Z"
   },
   "errors": {}
 }
