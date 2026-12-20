@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T20:42:12.725Z",
+  "updatedAt": "2026-12-20T23:57:02.282Z",
   "source": "Yahoo via GitHub Actions",
   "symbols": [
     "NVDA",
@@ -39,11 +39,11 @@
       "price": 670.7,
       "previousClose": 660.95,
       "change": 9.75,
-      "changePercent": 1.4751494061578032,
+      "changePercent": 1.48,
       "currency": "USD",
-      "exchange": "PCX",
-      "marketTime": "2026-12-18T21:00:00.000Z",
-      "source": "Yahoo"
+      "exchange": "PSE",
+      "marketTime": "2026-12-20T23:57:02.282Z",
+      "source": "Nasdaq"
     },
     "QQQ": {
       "symbol": "QQQ",
@@ -102,10 +102,10 @@
     }
   },
   "fx": {
-    "rate": 33.103,
+    "rate": 33.085,
     "source": "Yahoo",
     "symbol": "TWD=X",
-    "updatedAt": "2026-12-20T20:42:12.812Z"
+    "updatedAt": "2026-12-20T23:57:02.337Z"
   },
   "errors": {}
 }
