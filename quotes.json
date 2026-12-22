@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T02:54:28.229Z",
+  "updatedAt": "2026-12-22T09:57:49.702Z",
   "source": "Yahoo via GitHub Actions",
   "symbols": [
     "NVDA",
@@ -102,10 +102,10 @@
     }
   },
   "fx": {
-    "rate": 33.04,
+    "rate": 33.109,
     "source": "Yahoo",
     "symbol": "TWD=X",
-    "updatedAt": "2026-12-22T02:54:28.281Z"
+    "updatedAt": "2026-12-22T09:57:49.750Z"
   },
   "errors": {}
 }
