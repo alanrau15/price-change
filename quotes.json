@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T15:56:56.427Z",
+  "updatedAt": "2026-12-24T21:14:04.369Z",
   "source": "Yahoo via GitHub Actions",
   "symbols": [
     "NVDA",
@@ -14,68 +14,68 @@
   "quotes": {
     "NVDA": {
       "symbol": "NVDA",
-      "price": 142.4,
+      "price": 141.83,
       "previousClose": 140.81,
-      "change": 1.5900000000000034,
-      "changePercent": 1.129181166110364,
+      "change": 1.0200000000000102,
+      "changePercent": 0.7243803707123146,
       "currency": "USD",
       "exchange": "NMS",
-      "marketTime": "2026-12-24T15:56:53.000Z",
+      "marketTime": "2026-12-24T18:00:00.000Z",
       "source": "Yahoo"
     },
     "TSM": {
       "symbol": "TSM",
-      "price": 350.185,
+      "price": 348.11,
       "previousClose": 349.85,
-      "change": 0.33499999999997954,
-      "changePercent": 0.09575532371015565,
+      "change": -1.740000000000009,
+      "changePercent": -0.4973560097184533,
       "currency": "USD",
       "exchange": "NYQ",
-      "marketTime": "2026-12-24T15:56:51.000Z",
+      "marketTime": "2026-12-24T18:00:02.000Z",
       "source": "Yahoo"
     },
     "VOO": {
       "symbol": "VOO",
-      "price": 680.34,
+      "price": 680.68,
       "previousClose": 675.39,
-      "change": 4.9500000000000455,
-      "changePercent": 0.7329098742948587,
+      "change": 5.289999999999964,
+      "changePercent": 0.7832511585898464,
       "currency": "USD",
       "exchange": "PCX",
-      "marketTime": "2026-12-24T15:56:54.000Z",
+      "marketTime": "2026-12-24T18:00:00.000Z",
       "source": "Yahoo"
     },
     "QQQ": {
       "symbol": "QQQ",
-      "price": 682.555,
+      "price": 680.84,
       "previousClose": 677.26,
-      "change": 5.294999999999959,
-      "changePercent": 0.7818267725836399,
+      "change": 3.580000000000041,
+      "changePercent": 0.5286005374597704,
       "currency": "USD",
       "exchange": "NGM",
-      "marketTime": "2026-12-24T15:56:53.000Z",
+      "marketTime": "2026-12-24T18:00:00.000Z",
       "source": "Yahoo"
     },
     "GLW": {
       "symbol": "GLW",
-      "price": 107.58,
+      "price": 107.11,
       "previousClose": 109.1,
-      "change": -1.519999999999996,
-      "changePercent": -1.3932172318973384,
+      "change": -1.9899999999999949,
+      "changePercent": -1.8240146654445417,
       "currency": "USD",
       "exchange": "NYQ",
-      "marketTime": "2026-12-24T15:56:53.000Z",
+      "marketTime": "2026-12-24T18:02:55.000Z",
       "source": "Yahoo"
     },
     "MU": {
       "symbol": "MU",
-      "price": 773.305,
+      "price": 760.19,
       "previousClose": 771.03,
-      "change": 2.2749999999999773,
-      "changePercent": 0.295059854999154,
+      "change": -10.839999999999918,
+      "changePercent": -1.4059115728311373,
       "currency": "USD",
       "exchange": "NMS",
-      "marketTime": "2026-12-24T15:56:55.000Z",
+      "marketTime": "2026-12-24T18:00:01.000Z",
       "source": "Yahoo"
     },
     "BOXX": {
@@ -86,26 +86,26 @@
       "changePercent": 0.008364700961944891,
       "currency": "USD",
       "exchange": "BTS",
-      "marketTime": "2026-12-24T15:56:47.000Z",
+      "marketTime": "2026-12-24T18:00:00.000Z",
       "source": "Yahoo"
     },
     "ANT": {
       "symbol": "ANT",
-      "price": 159.848,
+      "price": 157.05,
       "previousClose": 152.91,
-      "change": 6.938000000000017,
-      "changePercent": 4.537309528480817,
+      "change": 4.140000000000015,
+      "changePercent": 2.707474985285472,
       "currency": "USD",
       "exchange": "NMS",
-      "marketTime": "2026-12-24T15:56:55.000Z",
+      "marketTime": "2026-12-24T18:00:01.000Z",
       "source": "Yahoo"
     }
   },
   "fx": {
-    "rate": 32.973,
+    "rate": 32.994,
     "source": "Yahoo",
     "symbol": "TWD=X",
-    "updatedAt": "2026-12-24T15:56:56.493Z"
+    "updatedAt": "2026-12-24T21:14:04.435Z"
   },
   "errors": {}
 }
